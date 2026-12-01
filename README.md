@@ -17,13 +17,11 @@
 
 ## 项目结构
 
-```text
-cinema-curation/
-├── source/                       # 可在 GitHub 浏览的 HTML、CSS 和 JavaScript
-├── release/                      # 完整网站 ZIP 的分卷，含媒体、字体和模型
-├── .github/workflows/pages.yml   # 解包并部署到 GitHub Pages
-└── README.md
-```
+- `index.html` 与根目录的 CSS、JavaScript 为网站入口与交互。
+- `cases/` 保存案例页面，`media/` 保存档案媒体。
+- `exhibition-media/` 保存展览图片、动画、字体相关物料和三维模型。
+- `wrangler.toml` 是课程仓库既有的静态站点配置。
+
 
 ## 环境要求
 
@@ -32,10 +30,9 @@ cinema-curation/
 ## 安装与运行
 
 ```sh
-git clone https://github.com/kuoyu-meal/cinema-curation.git
-cd cinema-curation
-python -c "from pathlib import Path; from zipfile import ZipFile; from io import BytesIO; parts = sorted(Path('release').glob('part-*')); ZipFile(BytesIO(b''.join(p.read_bytes() for p in parts))).extractall('site')"
-python -m http.server 8000 --directory site
+git clone https://github.com/CAASCD-Curation/A6-Cinema-Card.git
+cd A6-Cinema-Card
+python -m http.server 8000
 ```
 
 在浏览器打开 <http://localhost:8000/>。
@@ -46,7 +43,7 @@ python -m http.server 8000 --directory site
 
 ## 测试
 
-手动检查首页导航、档案筛选和案例页、海报与展具播放，以及模型加载、旋转、缩放和展签弹窗。部署工作流会检查解包后的入口文件，并发布完整站点。
+手动检查首页导航、档案筛选和案例页、海报与展具播放，以及模型加载、旋转、缩放和展签弹窗。课程仓库保留既有静态网站配置。
 
 ## 贡献成员
 
