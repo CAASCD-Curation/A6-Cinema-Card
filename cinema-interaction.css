@@ -1,0 +1,64 @@
+:root { --case-image-rim: #00ff00; }
+.archive-floating-screen {
+  position: fixed;
+  z-index: 5;
+  left: 50%;
+  top: 50%;
+  width: clamp(120px, 13.2vw, 216px);
+  aspect-ratio: 720 / 260;
+  pointer-events: none;
+  user-select: none;
+  transform: translate(-50%, -50%);
+}
+.archive-floating-screen svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.archive-floating-screen path {
+  fill: none;
+  stroke: var(--case-image-rim);
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+html:not([data-exhibition-section="archive"]) .archive-floating-screen,
+html[data-entry="cover"] .archive-floating-screen,
+body:not(:has(.archive-list:not([hidden]))) .archive-floating-screen { display: none; }
+body:has(#case-viewer[open]) .archive-floating-screen { visibility: hidden; }
+@media (max-width: 710px) {
+  .archive-floating-screen { width: clamp(86px, 24vw, 120px); }
+  .archive-floating-screen path { stroke-width: 2px; }
+}
+
+.archive-type-label { font-style: normal; font-weight: inherit; font-kerning: none; }
+.archive-type-word { display: inline-block; max-width: 100%; }
+.archive-type-glyph { display: inline-block; vertical-align: baseline; }
+
+/* Restore the original artwork color on hover or keyboard focus. */
+:is(.diagram-figure > a, .diagram-sheet, .gallery .enlarge) {
+  position: relative;
+}
+:is(.diagram-figure > a, .diagram-sheet, .gallery .enlarge) img {
+  filter: grayscale(1);
+  transition: filter 300ms ease;
+}
+[data-exhibition-page="archive"] .gallery .enlarge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1.5px solid var(--case-image-rim);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+[data-exhibition-page="archive"] .gallery .enlarge:is(:hover, :focus-visible)::after { opacity: 1; }
+html:not([data-house-lights]) :is(.diagram-figure > a, .diagram-sheet, .gallery .enlarge):is(:hover, :focus-visible) img,
+.diagram-scroll:focus-visible .diagram-sheet img { filter: none; }
+html[data-house-lights] .diagram-figure > a img:not(:is([data-exhibition-page="visual"], [data-exhibition-page="space"]) *) { filter: brightness(0) invert(1); }
+@media (prefers-reduced-motion: reduce) {
+  [data-exhibition-page="archive"] .gallery .enlarge::after,
+  :is(.diagram-figure > a, .diagram-sheet, .gallery .enlarge) img { transition: none; }
+}
+.archive-type-label.is-type-running .archive-type-glyph { clip-path: inset(-.15em 0); }

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="影院 CINEMA 内容档案。按放映机器、银幕与座位查阅策展案例。">
+<title>迷宫 — 影院内容档案</title>
+<link rel="icon" href="../mark.svg?v=2" type="image/svg+xml">
+<script src="../house-lights.js?v=entry-screen-28"></script>
+<link rel="stylesheet" href="../style.css?v=unified-type-110">
+<link rel="stylesheet" href="../viewer.css?v=green-screen-rim-79">
+  <link rel="stylesheet" href="../order.css?v=unified-type-110">
+<link rel="stylesheet" href="../cinema.css?v=shared-interaction-111">
+
+<script src="../viewer.js?v=screen-cut-89" defer></script>
+
+<script src="../archive-typography.js?v=117" defer></script>
+</head>
+<body>
+<svg class="cinema-light-filters" aria-hidden="true" width="0" height="0"><defs><filter id="archive-bloom" x="-50%" y="-60%" width="200%" height="220%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  .2126 .7152 .0722 0 -.32" result="bright-mask"/>
+    <feComposite in="bright-mask" in2="SourceGraphic" operator="in" result="highlights"/>
+    <feGaussianBlur in="highlights" stdDeviation="6" result="soft-highlights"/>
+    <feComponentTransfer in="soft-highlights" result="near-glow"><feFuncA type="linear" slope=".58"/></feComponentTransfer>
+    <feGaussianBlur in="highlights" stdDeviation="32" result="scattered-light"/>
+    <feComponentTransfer in="scattered-light" result="ambient-glow"><feFuncA type="linear" slope="1.15"/></feComponentTransfer>
+    <feGaussianBlur in="highlights" stdDeviation="72" result="room-light"/>
+    <feComponentTransfer in="room-light" result="far-glow"><feFuncA type="linear" slope=".65"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="near-glow" mode="screen" result="lit-image"/>
+    <feMerge><feMergeNode in="far-glow"/><feMergeNode in="ambient-glow"/><feMergeNode in="lit-image"/></feMerge>
+  </filter></defs></svg>
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header"><a class="brand" href="../index.html" aria-label="影院 CINEMA 入口封面">cinema.</a></header>
+<button class="house-light-toggle" type="button" role="switch" aria-checked="false" hidden>灯光<span aria-hidden="true"></span></button>
+<main id="main" class="container detail" tabindex="-1">
+<a class="back" href="../index.html?category=seat">← 返回座位档案</a>
+<header class="case-heading">
+  <div class="case-intro"><h1>迷宫</h1><div class="index-tags"><a href="../index.html?category=seat">座位</a><div class="case-keywords" aria-label="案例关键词"><a href="../index.html?keyword=%E8%BA%AB%E4%BD%93%E5%8F%82%E4%B8%8E">身体参与</a><a href="../index.html?keyword=%E7%A9%BA%E9%97%B4%E8%BF%B7%E5%90%91">空间迷向</a><a href="../index.html?keyword=%E9%9D%9E%E7%BA%BF%E6%80%A7">非线性</a></div></div><span>—</span></div>
+  <dl class="case-meta"><div><dt>创作者 / 出处</dt><dd>古代至现代空间原型</dd></div><div><dt>子主题</dt><dd>身体姿态与观看位置</dd></div><div><dt>材料</dt><dd>形式灵感</dd></div><div><dt>年代 / 地点</dt><dd>古代至今</dd></div></dl>
+</header>
+<dialog id="case-viewer" class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-auditorium">
+    <header class="viewer-header">
+      <div><h2 id="viewer-title" tabindex="-1">放映厅</h2><p class="viewer-caption" aria-live="polite"></p></div>
+      <div class="viewer-actions">
+        <button class="viewer-framing" type="button" aria-label="取景放大" title="取景放大" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M8 8h8v8H8z"/></svg></button>
+        <button class="viewer-toggle" type="button" aria-controls="viewer-controls" aria-expanded="false">放映设置</button>
+        <button class="viewer-reset" type="button" hidden>重置</button>
+        <button class="viewer-sound" type="button" aria-label="放映机声音" title="放映机声音" aria-pressed="false" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="viewer-sound-waves" d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/><path class="viewer-sound-off" d="m16 10 4 4m0-4-4 4"/></svg>
+        </button>
+        <button class="viewer-fullscreen" type="button" aria-label="浏览器全屏" title="浏览器全屏" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button>
+        <button class="viewer-close" type="button" aria-label="退出放映" title="退出放映 (Esc)">×</button>
+      </div>
+    </header>
+    <svg class="viewer-filters" aria-hidden="true" width="0" height="0">
+      <defs>
+        <filter id="viewer-channel-split" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB" primitiveUnits="objectBoundingBox">
+          <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/>
+          <feOffset dx="-.032" dy=".012" result="red"/>
+          <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/>
+          <feOffset dx=".032" dy="-.012" result="cyan"/>
+          <feBlend in="red" in2="cyan" mode="screen"/>
+        </filter>
+        <filter id="viewer-warp" x="-15%" y="-15%" width="130%" height="130%">
+          <feTurbulence type="fractalNoise" baseFrequency=".011 .025" numOctaves="2" seed="6" result="noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="95" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+    </svg>
+    <div class="viewer-stage" data-machine="steady" data-seat="middle">
+      <div class="viewer-projection" data-screen="single"><div class="viewer-frame" style="--slice:0;--column:0;--row:0"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:1;--column:1;--row:0" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:2;--column:2;--row:0" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:3;--column:0;--row:1" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:4;--column:1;--row:1" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:5;--column:2;--row:1" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:6;--column:0;--row:2" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:7;--column:1;--row:2" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div><div class="viewer-frame" style="--slice:8;--column:2;--row:2" aria-hidden="true"><div class="viewer-film"><img alt="" draggable="false"></div></div></div>
+      <div class="viewer-viewfinder" tabindex="0" role="group" aria-label="取景框：拖动选择区域，方向键移动，加减键调整大小，回车放大，Escape 取消" hidden><div class="viewer-crop-box"><span></span></div></div>
+      <div class="viewer-seat-row viewer-seat-row-distant" aria-hidden="true"></div>
+      <div class="viewer-seat-row viewer-seat-row-near" aria-hidden="true"></div>
+      <button class="viewer-arrow viewer-prev" type="button" aria-label="上一张图">‹</button>
+      <button class="viewer-arrow viewer-next" type="button" aria-label="下一张图">›</button>
+    </div>
+    <div class="viewer-program" hidden>
+      <p class="viewer-program-title"></p>
+      <div class="viewer-program-actions">
+        <button class="viewer-autoplay" type="button">暂停</button>
+        <a class="viewer-case-link" href="index.html">查看案例 ↗</a>
+      </div>
+    </div>
+    <div id="viewer-controls" class="viewer-controls" hidden><section class="viewer-group" aria-labelledby="viewer-machine">
+      <h3 id="viewer-machine"><span class="mono">01</span> 放映机器</h3>
+      <div class="viewer-options"><button type="button" class="viewer-choice" draggable="true" data-setting="machine" data-value="steady" title="原色" aria-label="数字放映机" aria-pressed="true">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M6 17h34l6 5v15H6zM10 37h5v4h-5zm24 0h5v4h-5z"/><circle cx="45" cy="27" r="9"/><circle class="cut" cx="45" cy="27" r="5"/><path d="m55 24 6-3v12l-6-3z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="machine" data-value="grain" title="粗颗粒" aria-label="35mm 放映机" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><circle cx="19" cy="14" r="12"/><circle cx="41" cy="12" r="10"/><circle class="cut" cx="19" cy="14" r="4"/><circle class="cut" cx="41" cy="12" r="3"/><path d="M12 25h36v14H12zm34 3 10-4v13l-10-4zM23 38h12v7H23z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="machine" data-value="stutter" title="断帧跳动" aria-label="16mm 放映机" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M13 19h33l5 8v12H13zM18 39h5v5h-5zm19 0h5v5h-5z"/><circle cx="21" cy="12" r="9"/><circle class="cut" cx="21" cy="12" r="3"/><path d="M30 15V6h10v3h-7v6zM49 27l10-4v12l-10-3z"/><path class="cut" d="M19 24h12v8H19z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="machine" data-value="damage" title="划痕与断片" aria-label="旧式放映机" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><circle cx="21" cy="13" r="11"/><circle class="cut" cx="21" cy="13" r="4"/><path d="M15 23h29v13H15zm27 3 12-4v13l-12-4zM27 34h4v7l10 6h-5l-7-4-7 4h-5l10-6z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="machine" data-value="negative" title="全幅反色" aria-label="负片检片台" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><circle cx="11" cy="14" r="8"/><circle cx="53" cy="14" r="8"/><circle class="cut" cx="11" cy="14" r="2.5"/><circle class="cut" cx="53" cy="14" r="2.5"/><path d="M8 23h48v14H8zm4 14h4v7h-4zm36 0h4v7h-4zM19 12h26v3H19z"/><path class="cut" d="M21 26h22v6H21z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="machine" data-value="split" title="红蓝通道错位" aria-label="三色分光机" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M5 15h29v23H5zM9 38h5v5H9zm15 0h5v5h-5zM42 25 60 12v4L45 27l15 11v4L42 29zM45 25h15v4H45z"/><circle cx="35" cy="26" r="10"/><circle class="cut" cx="35" cy="26" r="5"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="machine" data-value="warp" title="波浪扭曲" aria-label="变形镜头" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M8 14h13v22H8zm14 5 8-8h12l9 8v12l-9 8H30l-8-8zM51 19h7v12h-7z"/><path class="cut" d="M29 21q10-8 17 0v8q-8 8-17 0z"/></svg>
+    </button></div>
+    </section><section class="viewer-group" aria-labelledby="viewer-screen">
+      <h3 id="viewer-screen"><span class="mono">02</span> 银幕</h3>
+      <div class="viewer-options"><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="single" title="完整画幅" aria-label="平面银幕" aria-pressed="true">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M6 11h52v29H6z"/><path class="cut" d="M9 14h46v23H9z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="dual" title="左右取景" aria-label="并排双幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M4 13h26v25H4zm30 0h26v25H34z"/><path class="cut" d="M7 16h20v19H7zm30 0h20v19H37z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="multi" title="三段取景" aria-label="三联幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="m3 16 16-4v27L3 35zm19-4h20v27H22zm23 0 16 4v19l-16 4z"/><path class="cut" d="m6 18 10-3v21l-10-3zm19-3h14v21H25zm23 0 10 3v15l-10 3z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="curve" title="包围画面" aria-label="曲面银幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M5 9q27 14 54 0v29q-27 13-54 0z"/><path class="cut" d="M8 14q24 11 48 0v22q-24 11-48 0z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="small" title="集中视线" aria-label="小银幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M18 15h28v18H18zm12 18h4v8h-4zm-7 8h18v3H23z"/><path class="cut" d="M21 18h22v12H21z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="seven" title="七块错落的连续画幅" aria-label="七面屏" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M2 19h7v16H2zm9-3h7v16h-7zm9-3h7v16h-7zm9-3h7v16h-7zm9 3h7v16h-7zm9 3h7v16h-7zm9 3h7v16h-7z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="mosaic" title="画面切分成九格" aria-label="九宫格屏" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M10 7h13v10H10zm16 0h13v10H26zm16 0h13v10H42zM10 20h13v10H10zm16 0h13v10H26zm16 0h13v10H42zM10 33h13v10H10zm16 0h13v10H26zm16 0h13v10H42z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="wide" title="横向拉伸" aria-label="超宽银幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M3 19h58v12H3z"/><path class="cut" d="M6 22h52v6H6z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="vertical" title="纵向狭窄取景" aria-label="竖银幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M21 4h22v42H21z"/><path class="cut" d="M24 7h16v36H24z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="skew" title="倾斜透视" aria-label="斜角银幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="m8 8 49 11v18L8 43z"/><path class="cut" d="m11 12 43 10v12l-43 5z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="screen" data-value="dome" title="圆形视野" aria-label="穹顶银幕" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M5 36a27 27 0 0 1 54 0z"/><path class="cut" d="M9 33a23 23 0 0 1 46 0z"/></svg>
+    </button></div>
+    </section><section class="viewer-group" aria-labelledby="viewer-seat">
+      <h3 id="viewer-seat"><span class="mono">03</span> 座位</h3>
+      <div class="viewer-options"><button type="button" class="viewer-choice" draggable="true" data-setting="seat" data-value="middle" title="平视" aria-label="中排座" aria-pressed="true">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M24 8h14q5 0 5 5v14H19V13q0-5 5-5zM14 21h5v12h26V21h5v17H14zm3 17h4v6h-4zm26 0h4v6h-4z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="seat" data-value="front" title="贴近画面" aria-label="前排座" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M17 6h30q6 0 6 6v19H11V12q0-6 6-6zM5 24h6v13h42V24h6v18H5zm4 18h6v5H9zm40 0h6v5h-6z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="seat" data-value="back" title="拉开距离" aria-label="后排座" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="M13 11h38v3H13zM25 21h14q3 0 3 3v9H22v-9q0-3 3-3zM18 29h4v8h20v-8h4v12H18zm4 12h4v4h-4zm16 0h4v4h-4z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="seat" data-value="low" title="仰视银幕" aria-label="低位躺椅" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="m7 16 7-4 15 17h16l9-7 5 6-11 11H24zM19 40h30v5H19z"/></svg>
+    </button><button type="button" class="viewer-choice" draggable="true" data-setting="seat" data-value="aisle" title="偏轴斜视" aria-label="侧排座" aria-pressed="false">
+      <svg viewBox="0 0 64 48" aria-hidden="true"><path d="m25 7 23 6v19l-23-5zm-9 15 9 3v8l22 5v-9l7 2v15l-38-9zm3 15 4 1v6l-4-1zm27 7 4 1v3l-4-1z"/></svg>
+    </button></div>
+    </section></div>
+    </div>
+  </dialog>
+<div class="detail-grid">
+  <section class="gallery" aria-label="案例配图"><figure><a class="enlarge" href="../media/d-23.jpg" data-open-image aria-controls="case-viewer" aria-haspopup="dialog" aria-label="全屏放映图 1"><img src="../media/d-23.jpg" alt="迷宫 · 图 1" loading="eager" fetchpriority="high" decoding="async"><span aria-hidden="true">⤢</span></a><figcaption>
+      <span class="mono">图 01 · 共 1 张</span>
+      <span class="image-credit"><a href="https://www.bago.com.au/maze" target="_blank" rel="noopener noreferrer">图片来源 ↗</a><span>项目配图下载记录</span></span>
+    </figcaption></figure></section>
+  <section class="case-text" aria-label="案例资料">
+    <h2>案例简介</h2><p>传统电影由剪辑决定你下一秒看到什么；迷宫则让身体自己选择“下一镜”。它可以被视为一种可以用脚行走的非线性电影。同一个人在两个岔口之间可以回头，也可以继续前进，先看到的内容随路线而改变。</p><p class="case-emphasis"><em>“<span>转过每个拐角之前，下一段景象被墙遮住，观众的脚步决定画面什么时候显露。</span>”</em></p>
+    <div class="case-signals">
+    <a class="case-category" href="../index.html?category=seat" aria-label="主分类：座位">座位</a>
+    <div class="case-keywords" aria-label="案例关键词"><a href="../index.html?keyword=%E8%BA%AB%E4%BD%93%E5%8F%82%E4%B8%8E">身体参与</a><a href="../index.html?keyword=%E7%A9%BA%E9%97%B4%E8%BF%B7%E5%90%91">空间迷向</a><a href="../index.html?keyword=%E9%9D%9E%E7%BA%BF%E6%80%A7">非线性</a></div>
+    <div class="case-view-icons" role="group" aria-label="观看方式"><a class="case-view-icon" href="../media/d-23.jpg" data-view-preset="seat:front" aria-controls="case-viewer" aria-haspopup="dialog" aria-label="以前排座观看：贴近画面" title="以前排座观看：贴近画面"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M17 6h30q6 0 6 6v19H11V12q0-6 6-6zM5 24h6v13h42V24h6v18H5zm4 18h6v5H9zm40 0h6v5h-6z"/></svg></a><a class="case-view-icon" href="../media/d-23.jpg" data-view-preset="seat:low" aria-controls="case-viewer" aria-haspopup="dialog" aria-label="以低位躺椅观看：仰视银幕" title="以低位躺椅观看：仰视银幕"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="m7 16 7-4 15 17h16l9-7 5 6-11 11H24zM19 40h30v5H19z"/></svg></a></div>
+  </div>
+    <dl><div><dt>跨类关联</dt><dd>银幕</dd></div></dl>
+    <h2>归类说明</h2><p>身体移动选择观看顺序，替代固定座位与线性剪辑。归类借用座位章节关于身体位置的提问，以行走作为理解镜头先后顺序的另一种方式。</p><p class="case-emphasis"><em>“<span>迷宫将剪辑的先后交给身体位置，停顿、回头和绕行都可能重写一段观看顺序。</span>”</em></p>
+    
+    
+  </section>
+</div>
+</main>
+<footer><span>CINEMA / 影院</span><a href="#main">返回顶部 ↑</a></footer>
+</body>
+</html>
