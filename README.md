@@ -17,11 +17,10 @@
 
 ## 项目结构
 
-- `index.html` 与根目录的 CSS、JavaScript 为网站入口与交互。
-- `cases/` 保存案例页面，`media/` 保存档案媒体。
-- `exhibition-media/` 保存展览图片、动画、字体相关物料和三维模型。
-- `wrangler.toml` 是课程仓库既有的静态站点配置。
-
+- `site/` 是完整的静态网站。目录内的 HTML、CSS 和 JavaScript 负责页面和交互。
+- `site/cases/` 保存案例页面，`site/media/` 保存档案媒体。
+- `site/exhibition-media/` 保存展览图片、动画和三维模型。
+- `wrangler.toml` 将 `site/` 设为 Cloudflare 静态资源目录。
 
 ## 环境要求
 
@@ -32,7 +31,7 @@
 ```sh
 git clone https://github.com/CAASCD-Curation/A6-Cinema-Card.git
 cd A6-Cinema-Card
-python -m http.server 8000
+python -m http.server 8000 --directory site
 ```
 
 在浏览器打开 <http://localhost:8000/>。

@@ -1,7 +1,6 @@
 name = "a6-card"
 compatibility_date = "2026-09-13"
 
-# 纯静态站点：仓库根目录即输出目录，无构建命令
-# （依据仓库证据：仅含两个静态 HTML 文件，无 package.json / 构建脚本）
+# 静态网站资源位于 site/，无需构建命令。
 [assets]
-directory = "./"
+directory = "./site"
